@@ -224,7 +224,7 @@
 
   function syncLinks(message) {
     var subject = "Wholesale enquiry — Master Tea Depot";
-    waBtn.href = "https://wa.me/919157766763?text=" + encodeURIComponent(message);
+    waBtn.href = "https://wa.me/919714881966?text=" + encodeURIComponent(message);
     mailBtn.href =
       "mailto:master.tea.depot.1999@gmail.com?subject=" +
       encodeURIComponent(subject) +
